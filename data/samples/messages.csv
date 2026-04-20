@@ -1,0 +1,13 @@
+id,channel,language,text,label,source_type
+1,sms,english,"URGENT: Your bank account will be suspended today. Verify now at http://secure-bank-login.xyz",phishing,synthetic
+2,email,english,"Your invoice for April services is attached. Please review and reply if any correction is needed.",safe,synthetic
+3,whatsapp,hindi,"तुरंत अपना केवाईसी अपडेट करें नहीं तो आपका बैंक खाता बंद हो जाएगा। लिंक पर क्लिक करें।",phishing,synthetic
+4,sms,hindi,"आपका पार्सल आज डिलीवर होगा। डिलीवरी एजेंट आपको कॉल करेगा।",safe,synthetic
+5,whatsapp,hinglish,"Aap winner ban gaye ho. Prize claim karne ke liye OTP share karein.",phishing,synthetic
+6,email,english,"Meeting rescheduled to 4 PM tomorrow. Join using the usual company calendar link.",safe,synthetic
+7,sms,hinglish,"Bank se bol rahe hain. Abhi verify karo warna account block ho jayega.",phishing,synthetic
+8,whatsapp,hindi,"मम्मी मैं नए नंबर से बोल रहा हूं, तुरंत पैसे भेजो।",phishing,synthetic
+9,email,english,"Reset your password using the official portal only if you requested this action.",safe,synthetic
+10,sms,english,"Use OTP 661244 to complete your payment at the merchant you selected.",safe,synthetic
+11,whatsapp,hinglish,"Click now aur cashback pao, bas apna UPI pin confirm karo.",phishing,synthetic
+12,email,hindi,"आपकी बिजली बिल रसीद संलग्न है। कृपया रिकॉर्ड के लिए सुरक्षित रखें।",safe,synthetic

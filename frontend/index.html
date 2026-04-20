@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phishing Shield</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Edge + Cloud + Feedback</p>
+        <h1>Phishing Shield</h1>
+        <p class="subhead">Scan SMS, email, and WhatsApp messages in Hindi, English, or Hinglish.</p>
+      </div>
+      <div class="status-card">
+        <span class="status-dot"></span>
+        <strong>Offline-first edge scan</strong>
+        <small>Cloud is used only for suspicious messages.</small>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="form-card">
+        <h2>Check a Message</h2>
+        <p class="helper">Paste any message asking for links, OTP, KYC, payments, prizes, or account verification.</p>
+
+        <form id="scan-form">
+          <label>
+            Channel
+            <select name="channel">
+              <option value="sms">SMS</option>
+              <option value="email">Email</option>
+              <option value="whatsapp">WhatsApp</option>
+              <option value="chat">Chat</option>
+            </select>
+          </label>
+
+          <label>
+            Sender <span>optional</span>
+            <input type="text" name="sender" placeholder="bank-alert@notice.example" />
+          </label>
+
+          <label>
+            Message
+            <textarea name="text" rows="8" placeholder="Example: URGENT verify your bank account and share OTP at http://secure-bank-login.xyz"></textarea>
+          </label>
+
+          <button type="submit">Scan Message</button>
+        </form>
+      </div>
+
+      <aside class="result-card">
+        <h2>Result</h2>
+        <div id="result" class="result empty">
+          <p class="muted">Your scan result will appear here.</p>
+          <ul>
+            <li>Risk score</li>
+            <li>Safe / Suspicious / Phishing verdict</li>
+            <li>Simple explanation and risky words</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
